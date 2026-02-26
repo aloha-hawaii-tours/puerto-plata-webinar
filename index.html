@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Travel Webinar - Aloha Hawaii Tours & Travel</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+            background-color: #f0f4f8; 
+            line-height: 1.6;
+        }
+        .container { 
+            max-width: 600px; 
+            margin: 20px auto; 
+            background: #ffffff; 
+            border-radius: 16px; 
+            overflow: hidden; 
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1); 
+        }
+        .header { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            padding: 40px 30px; 
+            text-align: center; 
+        }
+        .header h1 { 
+            color: #ffffff; 
+            font-size: 28px; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 2px; 
+            margin-bottom: 10px;
+        }
+        .header p { 
+            color: #e0e7ff; 
+            font-size: 16px; 
+        }
+        .hero-img { 
+            width: 100%; 
+            height: 300px; 
+            object-fit: cover; 
+            display: block; 
+        }
+        .content { padding: 40px 30px; }
+        h2 { 
+            color: #1e293b; 
+            font-size: 26px; 
+            font-weight: 700; 
+            text-align: center; 
+            margin-bottom: 20px;
+        }
+        .intro { 
+            color: #475569; 
+            font-size: 16px; 
+            text-align: center; 
+            margin-bottom: 25px;
+        }
+        .learn-box { 
+            background: #f8fafc; 
+            border-radius: 12px; 
+            padding: 25px; 
+            margin: 25px 0;
+        }
+        .learn-box h3 { 
+            color: #7c3aed; 
+            font-size: 18px; 
+            margin-bottom: 15px;
+        }
+        .learn-box ul { 
+            color: #475569; 
+            font-size: 15px; 
+            padding-left: 20px;
+        }
+        .learn-box li { margin-bottom: 8px; }
+        
+        /* Puerto Plata Section */
+        .puerto-plata { 
+            border: 3px solid #f59e0b; 
+            border-radius: 16px; 
+            overflow: hidden; 
+            margin: 30px 0;
+        }
+        .pp-header { 
+            background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); 
+            padding: 25px; 
+            text-align: center;
+        }
+        .pp-header h2 { 
+            color: #ffffff; 
+            font-size: 26px; 
+            margin-bottom: 8px;
+        }
+        .pp-header p { 
+            color: #fef3c7; 
+            font-size: 15px;
+        }
+        .pp-img { 
+            width: 100%; 
+            height: 280px; 
+            object-fit: cover; 
+            display: block;
+        }
+        .pp-content { 
+            padding: 25px; 
+            background: #fffbeb;
+        }
+        .pp-content h3 { 
+            color: #92400e; 
+            font-size: 18px; 
+            border-bottom: 2px solid #fcd34d; 
+            padding-bottom: 10px; 
+            margin: 20px 0 15px;
+        }
+        .pp-content ul { 
+            color: #78350f; 
+            font-size: 14px; 
+            padding-left: 20px;
+        }
+        .pp-content li { margin-bottom: 6px; }
+        .nested-list { margin-top: 5px; }
+        .nested-list li { margin-bottom: 4px; }
+        
+        .resort-box { 
+            background: #ffffff; 
+            border-radius: 8px; 
+            padding: 15px; 
+            margin-bottom: 15px;
+        }
+        .resort-box h4 { 
+            color: #d97706; 
+            font-size: 16px; 
+            margin-bottom: 10px;
+        }
+        .resort-box ul { 
+            color: #57534e; 
+            font-size: 14px;
+        }
+        
+        /* Sale Pricing */
+        .sale-box { 
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%); 
+            border-radius: 12px; 
+            padding: 20px; 
+            text-align: center; 
+            margin-top: 20px;
+        }
+        .sale-inner { 
+            background: #fef2f2; 
+            border-radius: 8px; 
+            padding: 15px; 
+            margin-bottom: 15px;
+        }
+        .sale-badge { 
+            display: inline-block; 
+            background: #dc2626; 
+            color: #ffffff; 
+            padding: 5px 15px; 
+            border-radius: 20px; 
+            font-weight: 700; 
+            font-size: 14px; 
+            margin-bottom: 10px;
+        }
+        .sale-text { 
+            font-size: 18px; 
+            color: #7f1d1d; 
+            font-weight: 700;
+        }
+        .original-price { 
+            font-size: 28px; 
+            color: #991b1b; 
+            text-decoration: line-through; 
+            margin: 10px 0;
+        }
+        .sale-label { 
+            font-size: 16px; 
+            color: #57534e;
+        }
+        .sale-price { 
+            font-size: 42px; 
+            color: #16a34a; 
+            font-weight: 800; 
+            margin: 5px 0;
+        }
+        .sale-guests { 
+            font-size: 14px; 
+            color: #57534e; 
+            font-weight: 600;
+        }
+        .sale-note { 
+            color: #fecaca; 
+            font-size: 13px; 
+            font-style: italic;
+        }
+        
+        .cert-box { 
+            background: #ecfdf5; 
+            border-radius: 8px; 
+            padding: 15px; 
+            margin-bottom: 15px;
+        }
+        .cert-box h4 { color: #059669; font-size: 16px; margin-bottom: 10px; }
+        .cert-box ul { color: #065f46; font-size: 14px; }
+        
+        .testimonial-box { 
+            background: #ffffff; 
+            border-left: 4px solid #f59e0b; 
+            border-radius: 0 8px 8px 0; 
+            padding: 15px; 
+            margin-top: 15px;
+        }
+        .testimonial-box p { 
+            color: #57534e; 
+            font-size: 14px; 
+            font-style: italic;
+        }
+        .testimonial-box .author { 
+            color: #d97706; 
+            font-size: 12px; 
+            font-weight: 600; 
+            margin-top: 8px;
+        }
+        
+        /* Voucher Section */
+        .voucher { 
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); 
+            border-radius: 16px; 
+            padding: 30px; 
+            text-align: center; 
+            margin: 25px 0;
+        }
+        .voucher h3 { 
+            color: #ffffff; 
+            font-size: 24px; 
+            margin-bottom: 10px;
+        }
+        .voucher p { 
+            color: #fff0f5; 
+            font-size: 15px; 
+            margin-bottom: 15px;
+        }
+        .voucher-features { 
+            background: rgba(255,255,255,0.2); 
+            border-radius: 8px; 
+            padding: 15px;
+        }
+        .voucher-features p { 
+            color: #ffffff; 
+            font-size: 14px; 
+            font-weight: 600; 
+            margin: 0;
+        }
+        
+        /* Bonus */
+        .bonus { 
+            background: #fef3c7; 
+            border: 2px solid #f59e0b; 
+            border-radius: 12px; 
+            padding: 20px; 
+            text-align: center; 
+            margin: 20px 0;
+        }
+        .bonus p { 
+            color: #92400e; 
+            font-size: 16px; 
+            font-weight: 700; 
+            margin: 0;
+        }
+        
+        /* Times Section */
+        .times { 
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%); 
+            border-radius: 16px; 
+            padding: 25px; 
+            margin: 30px 0;
+        }
+        .times h3 { 
+            color: #ffffff; 
+            font-size: 22px; 
+            text-align: center; 
+            margin-bottom: 20px;
+        }
+        .times-grid { 
+            background: rgba(255,255,255,0.95); 
+            border-radius: 12px; 
+            padding: 20px;
+        }
+        .time-row { 
+            padding: 12px; 
+            border-bottom: 1px dashed #d1fae5; 
+            text-align: center;
+        }
+        .time-row:last-child { border-bottom: none; }
+        .timezone { 
+            display: inline-block; 
+            background: #ecfdf5; 
+            color: #059669; 
+            padding: 8px 16px; 
+            border-radius: 20px; 
+            font-weight: 700; 
+            font-size: 15px; 
+            margin-bottom: 5px;
+        }
+        .time { 
+            color: #1e293b; 
+            font-size: 18px; 
+            font-weight: 700;
+        }
+        .times-note { 
+            color: #d1fae5; 
+            font-size: 13px; 
+            text-align: center; 
+            margin-top: 15px; 
+            font-style: italic;
+        }
+        
+        /* CTA Buttons */
+        .cta-section { margin: 30px 0; text-align: center; }
+        .cta-note { 
+            color: #6b7280; 
+            font-size: 14px; 
+            font-style: italic; 
+            margin-bottom: 15px;
+        }
+        .btn-primary { 
+            display: inline-block; 
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%); 
+            color: #ffffff; 
+            text-decoration: none; 
+            padding: 18px 40px; 
+            border-radius: 50px; 
+            font-size: 18px; 
+            font-weight: 700; 
+            text-transform: uppercase; 
+            letter-spacing: 1px; 
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.4);
+            transition: transform 0.2s;
+        }
+        .btn-primary:hover { transform: translateY(-2px); }
+        .passcode { 
+            color: #6b7280; 
+            font-size: 13px; 
+            margin-top: 10px;
+        }
+        
+        .cta-secondary { 
+            display: inline-block; 
+            background: #6366f1; 
+            color: #ffffff; 
+            text-decoration: none; 
+            padding: 14px 30px; 
+            border-radius: 30px; 
+            font-size: 15px; 
+            font-weight: 600;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+        .cta-secondary:hover { background: #4f46e5; }
+        
+        /* Partners */
+        .partners { margin: 40px 0 20px; text-align: center; }
+        .partners h3 { 
+            color: #1e293b; 
+            font-size: 18px; 
+            margin-bottom: 20px;
+        }
+        .partners-box { 
+            background: #f8fafc; 
+            border-radius: 12px; 
+            padding: 20px;
+        }
+        .partner-logos { margin-bottom: 15px; }
+        .partner-logos img { 
+            height: 35px; 
+            margin: 5px 15px; 
+            vertical-align: middle;
+        }
+        .partner-tags span { 
+            display: inline-block; 
+            background: #e0e7ff; 
+            color: #4338ca; 
+            padding: 8px 16px; 
+            border-radius: 20px; 
+            font-weight: 600; 
+            font-size: 14px; 
+            margin: 5px;
+        }
+        
+        /* Testimonials */
+        .testimonials-section { margin: 40px 0 20px; }
+        .testimonials-section h3 { 
+            color: #1e293b; 
+            font-size: 20px; 
+            text-align: center; 
+            margin-bottom: 20px;
+        }
+        .testimonial-item { 
+            background: #fafafa; 
+            border-left: 4px solid; 
+            padding: 20px; 
+            margin-bottom: 15px;
+        }
+        .testimonial-item p { 
+            color: #4b5563; 
+            font-size: 14px; 
+            font-style: italic;
+        }
+        .testimonial-item .author { 
+            font-size: 13px; 
+            font-weight: 600; 
+            margin-top: 10px;
+        }
+        .testimonial-item.purple { border-color: #8b5cf6; }
+        .testimonial-item.purple .author { color: #7c3aed; }
+        .testimonial-item.green { border-color: #10b981; }
+        .testimonial-item.green .author { color: #059669; }
+        .testimonial-item.orange { border-color: #f59e0b; }
+        .testimonial-item.orange .author { color: #d97706; }
+        .testimonial-item.pink { border-color: #ec4899; }
+        .testimonial-item.pink .author { color: #db2777; }
+        .testimonial-item.blue { border-color: #3b82f6; }
+        .testimonial-item.blue .author { color: #2563eb; }
+        
+        /* Referral */
+        .referral { 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+            border-radius: 12px; 
+            padding: 25px; 
+            text-align: center; 
+            margin: 30px 0;
+        }
+        .referral h4 { 
+            color: #ffffff; 
+            font-size: 18px; 
+            margin-bottom: 10px;
+        }
+        .referral p { 
+            color: #e0e7ff; 
+            font-size: 14px; 
+            margin-bottom: 15px;
+        }
+        .btn-referral { 
+            display: inline-block; 
+            background: #ffffff; 
+            color: #7c3aed; 
+            text-decoration: none; 
+            padding: 12px 25px; 
+            border-radius: 25px; 
+            font-size: 14px; 
+            font-weight: 700;
+            transition: transform 0.2s;
+        }
+        .btn-referral:hover { transform: translateY(-2px); }
+        
+        /* Footer */
+        .footer { 
+            background: #1e293b; 
+            padding: 30px; 
+            text-align: center;
+        }
+        .footer h3 { 
+            color: #ffffff; 
+            font-size: 20px; 
+            margin-bottom: 10px;
+        }
+        .footer .phone { 
+            color: #94a3b8; 
+            font-size: 24px; 
+            font-weight: 700; 
+            margin-bottom: 15px;
+        }
+        .footer .disclaimer { 
+            color: #64748b; 
+            font-size: 12px; 
+            line-height: 1.5;
+        }
+        
+        @media (max-width: 600px) {
+            .container { margin: 0; border-radius: 0; }
+            .content { padding: 30px 20px; }
+            .header { padding: 30px 20px; }
+            .header h1 { font-size: 24px; }
+            h2 { font-size: 22px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🌺 Aloha Hawaii Tours & Travel</h1>
+            <p>Your Gateway to Zero-Markup Travel</p>
+        </div>
+        
+        <!-- Hero Image -->
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?w=800" alt="Tropical Beach Resort" class="hero-img">
+        
+        <!-- Main Content -->
+        <div class="content">
+            <h2>🌴 You're Invited to Our Exclusive Travel Webinar!</h2>
+            
+            <p class="intro">
+                Discover how to book <strong>hotels, cruises & vacations at zero markups</strong> using our revolutionary online platform. Not a timeshare. No fee to attend. No membership obligations. Just pure savings! ✨
+            </p>
+            
+            <!-- What You'll Learn -->
+            <div class="learn-box">
+                <h3>📺 In This 45-Min Interactive Session:</h3>
+                <ul>
+                    <li>Live demo of our exclusive booking platform</li>
+                    <li>How to access wholesale hotel & cruise rates</li>
+                    <li>Step-by-step booking walkthrough</li>
+                    <li>Q&A with our travel experts</li>
+                </ul>
+            </div>
+            
+            <!-- PUERTO PLATA FEATURE SECTION -->
+            <div class="puerto-plata">
+                <div class="pp-header">
+                    <h2>🏝️ FEATURED DESTINATION: PUERTO PLATA</h2>
+                    <p>The Silver Coast of the Dominican Republic • 5-Night All-Inclusive Resort</p>
+                </div>
+                <!-- WORKING IMAGE - Cofresi Beach Puerto Plata (Lifestyle Tropical Resort location) -->
+                <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/12/3a/0a/9c/20180225-133439-001-largejpg.jpg?w=900&h=-1&s=1" alt="Puerto Plata Cofresi Beach - Lifestyle Tropical Resort" class="pp-img">
+                <div class="pp-content">
+                    
+                    <h3>📍 Location</h3>
+                    <ul>
+                        <li><strong>Northern coast of Dominican Republic</strong> on the Atlantic Ocean</li>
+                        <li>Located at <strong>Cofresi Beach</strong> – the jewel of the Amber Coast</li>
+                        <li>Just 20 minutes from <strong>Gregorio Luperón International Airport (POP)</strong></li>
+                        <li>Situated between the ocean and <strong>Cordillera Septentrional mountains</strong></li>
+                        <li>Known as the <strong>"Silver Coast"</strong> – Puerto Plata translates to "Silver Port"</li>
+                    </ul>
+                    
+                    <h3>🏨 Lifestyle Tropical Beach Resort & Spa</h3>
+                    
+                    <div class="resort-box">
+                        <h4>Accommodation Details:</h4>
+                        <ul>
+                            <li><strong>5 Nights / 6 Days</strong> in luxury accommodations</li>
+                            <li><strong>One-Bedroom Suite</strong> – perfect for 2 Adults & 2 Kids (12 & under)</li>
+                            <li>Room accommodates <strong>up to 4 people</strong></li>
+                            <li>Separate bedroom with <strong>king-size bed</strong></li>
+                            <li>Private bathroom with shower</li>
+                            <li>Living area with <strong>sofa bed</strong> & flat-screen TV</li>
+                            <li><strong>Fully-equipped kitchenette</strong> with refrigerator & coffee maker</li>
+                            <li>Private balcony or terrace</li>
+                            <li>Complimentary hotel stay valued at <strong>up to $1,754</strong></li>
+                        </ul>
+                        
+                        <!-- SALE PRICING HIGHLIGHT -->
+                        <div class="sale-box">
+                            <div class="sale-inner">
+                                <span class="sale-badge">🔥 SALE!</span>
+                                <div class="sale-text">5 Nights • 85% OFF</div>
+                                <div class="original-price">$1,754</div>
+                                <div class="sale-label">Your Total:</div>
+                                <div class="sale-price">$239.70</div>
+                                <div class="sale-guests">Up to 4 Guests</div>
+                            </div>
+                            <p class="sale-note">Limited time offer for webinar attendees!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="resort-box">
+                        <h4>All-Inclusive Features:</h4>
+                        <ul>
+                            <li><strong>Unlimited meals, drinks & alcohol</strong></li>
+                            <li><strong>11 Restaurants</strong> including:
+                                <ul class="nested-list">
+                                    <li>Casablanca International Buffet</li>
+                                    <li>Indochine Asian Fusion</li>
+                                    <li>The Blue Lagoon Caribbean Grill</li>
+                                    <li>Bellini Italian Cuisine</li>
+                                    <li>Trapiche Paradise Mexican</li>
+                                    <li>El Pilón Authentic Dominican</li>
+                                    <li>Rodizio Brazilian Churrascaria</li>
+                                </ul>
+                            </li>
+                            <li><strong>11 Bars</strong> including 3 poolside options</li>
+                            <li><strong>14 Swimming Pools</strong> (12 main pools + children's areas)</li>
+                            <li><strong>1.5 miles of pristine beachfront</strong> on Cofresi Beach</li>
+                            <li><strong>Two full-service spas</strong> for pampering</li>
+                            <li><strong>Fitness centers & tennis courts</strong></li>
+                            <li><strong>Water sports & snorkeling</strong></li>
+                            <li><strong>Nightly entertainment & shows</strong></li>
+                            <li><strong>Supervised Kids Club</strong> (ages 4-12) & Teen Club</li>
+                            <li><strong>Casino, nightclub & shopping</strong> on property</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="resort-box">
+                        <h4>Resort Highlights:</h4>
+                        <ul>
+                            <li>Mediterranean-style architecture with Caribbean influence</li>
+                            <li>Cobblestone pathways blending with mountain & ocean views</li>
+                            <li><strong>Two exclusive beaches</strong> with golden sands</li>
+                            <li>Lush tropical gardens & stunning coastline</li>
+                            <li>24/7 shuttle service throughout the resort complex</li>
+                            <li>On-site medical clinic & pharmacy</li>
+                            <li>ATM, duty-free shop & gift shops</li>
+                            <li>Scuba diving lessons available</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="cert-box">
+                        <h4>⏰ Certificate Details:</h4>
+                        <ul>
+                            <li><strong>18 months to use</strong> your hotel stay</li>
+                            <li>Must activate before expiration</li>
+                            <li>Certificate emailed same day of webinar attendance</li>
+                            <li>Your exclusive Puerto Plata travel certificate</li>
+                        </ul>
+                    </div>
+                    
+                    <h3>🌟 Explore Puerto Plata</h3>
+                    <ul>
+                        <li><strong>Mount Isabel de Torres</strong> – Take the Teleférico cable car to the summit for breathtaking views</li>
+                        <li><strong>Fort San Felipe</strong> – 16th-century colonial fortress with military museum</li>
+                        <li><strong>Amber Museum</strong> – Discover prehistoric fossils in Dominican amber</li>
+                        <li><strong>Malecón Boardwalk</strong> – Scenic seaside promenade perfect for sunset strolls</li>
+                        <li><strong>Playa Dorada</strong> – Famous golden sand beach with world-class golf</li>
+                        <li><strong>Damajagua Waterfalls</strong> – 27 cascading waterfalls for adventure seekers</li>
+                        <li><strong>Cabarete</strong> – World-renowned windsurfing & kitesurfing capital (nearby)</li>
+                        <li><strong>Sosúa</strong> – Pristine reefs for snorkeling & diving (nearby)</li>
+                    </ul>
+                    
+                    <div class="testimonial-box">
+                        <p>"Staying at Lifestyle Tropical Resort was the best decision we made—every moment felt like pure paradise, with stunning beaches, unlimited drinks, and incredible service that made us feel like VIPs. If you're looking for the ultimate all-inclusive escape that delivers way more than you expect, this is it."</p>
+                        <div class="author">— Recent Guest Review</div>
+                    </div>
+                    
+                </div>
+            </div>
+            
+            <!-- Exclusive Puerto Plata Vacation Voucher -->
+            <div class="voucher">
+                <h3>🎁 Exclusive Puerto Plata Vacation Voucher</h3>
+                <p>Join us and receive an <strong>exclusive Puerto Plata travel certificate</strong> — emailed to you the same day! Experience the jewel of the Dominican Republic's Amber Coast.</p>
+                <div class="voucher-features">
+                    <p>🏨 5-Night All-Inclusive Beachfront Resort • 🍽️ 11 Restaurants & 11 Bars • 👨‍👩‍👧‍👦 Up to 4 Guests</p>
+                </div>
+            </div>
+            
+            <!-- BONUS Highlight -->
+            <div class="bonus">
+                <p>💰 BONUS: Get a $100 Rewards Voucher when you join via Laptop, Desktop or Tablet for the best viewing experience!</p>
+            </div>
+            
+            <!-- Live Session Times -->
+            <div class="times">
+                <h3>🕐 We're LIVE Daily (Including Weekends!)</h3>
+                <div class="times-grid">
+                    <div class="time-row">
+                        <span class="timezone">Eastern (ET)</span>
+                        <div class="time">1:00 PM – 7:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Central (CST)</span>
+                        <div class="time">12:00 PM – 6:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Mountain (MST)</span>
+                        <div class="time">11:00 AM – 5:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Pacific (PST)</span>
+                        <div class="time">10:00 AM – 4:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Hawaii (HST)</span>
+                        <div class="time">8:00 AM – 2:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Vancouver (PST)</span>
+                        <div class="time">10:00 AM – 4:00 PM</div>
+                    </div>
+                    <div class="time-row">
+                        <span class="timezone">Alaska (AKST)</span>
+                        <div class="time">9:00 AM – 3:00 PM</div>
+                    </div>
+                </div>
+                <p class="times-note">Join any time during these hours – we're here to help you save!</p>
+            </div>
+            
+            <!-- CTA Buttons -->
+            <div class="cta-section">
+                <p class="cta-note">If you saw this email during our live session, join now through the link below:</p>
+                <a href="https://zoom.us/my/alohatravel?pwd=ckhzbFk5ZElBSjhxSDF1YkpVOGRCZz09" class="btn-primary">🚀 JOIN NOW (We're Live!)</a>
+                <p class="passcode">Passcode: <strong>8080</strong></p>
+            </div>
+            
+            <div class="cta-section">
+                <p style="color: #6b7280; font-size: 14px; margin-bottom: 10px;">Outside our live hours?</p>
+                <a href="https://forms.gle/V8Gu1ipKVaxWaE7D6" class="cta-secondary">📅 Schedule for Next Session</a>
+            </div>
+            
+            <!-- Trusted Hotel Partners -->
+            <div class="partners">
+                <h3>🏨 Trusted Hotel Partners</h3>
+                <div class="partners-box">
+                    <div class="partner-logos">
+                        <img src="https://corporate.wyndhamhotels.com/wp-content/uploads/2020/06/Wyndham-Hotels-Resorts-Logo.png" alt="Wyndham">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Marriott_International.svg/320px-Marriott_International.svg.png" alt="Marriott">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Hilton_Worldwide_logo.svg/320px-Hilton_Worldwide_logo.svg.png" alt="Hilton">
+                        <img src="https://newsroom.hyatt.com/sites/default/files/styles/max_2600x2600/public/2021-03/Hyatt%20Logo%20Primary%20Black.png" alt="Hyatt">
+                    </div>
+                    <div class="partner-tags">
+                        <span>Accor</span>
+                        <span>InterContinental</span>
+                        <span>Renaissance</span>
+                        <span>Fairmont Hotels & Resorts</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Testimonials -->
+            <div class="testimonials-section">
+                <h3>💬 What Our Travelers Say</h3>
+                
+                <div class="testimonial-item purple">
+                    <p>"I attended this travel webinar and was impressed with the resort rates and the website is so easy to use. I wasn't pressured to become a member... I recommend this to my friends and family and I'm forever Blessed."</p>
+                    <div class="author">— December 2024</div>
+                </div>
+                
+                <div class="testimonial-item green">
+                    <p>"We had the greatest honeymoon vacation with Aloha travel. It was all inclusive I didn't have to do anything but relax and have fun... The resort was great I would recommend for everyone wanting to take a trip!"</p>
+                    <div class="author">— Honeymooners, Kauai</div>
+                </div>
+                
+                <div class="testimonial-item orange">
+                    <p>"This was absolutely the VERY BEST vacation we have taken!!! Our Waikiki all-inclusive Premier vacation was Excellent. Aloha Hawaii Tours & Travel staff was so helpful and personable!!!!"</p>
+                    <div class="author">— Brian & Melody Smith, Greensboro NC</div>
+                </div>
+                
+                <div class="testimonial-item pink">
+                    <p>"Our 2-Island 8-Day vacation was excellent – dining, tours & excursions, our hotels... We will surely book with Aloha Hawaii Tours & Travel EVERY time!"</p>
+                    <div class="author">— Victoria & Ryan, Rhode Island</div>
+                </div>
+                
+                <div class="testimonial-item blue">
+                    <p>"The staff was excellent, too, Nina, our booking agent at AHV, was amazing throughout our entire experience... This was by far the easiest trip we have ever been on! We will definitely be using Aloha Hawaii Tours & Travel again."</p>
+                    <div class="author">— Michael & Lori, Illinois</div>
+                </div>
+            </div>
+            
+            <!-- Referral Section -->
+            <div class="referral">
+                <h4>🤝 Know Someone Who Loves to Travel?</h4>
+                <p>Share the savings! Refer a friend and they can join too.</p>
+                <a href="https://rebrand.ly/TravelReferral" class="btn-referral">Share Referral Link</a>
+            </div>
+            
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <h3>🌺 Aloha Hawaii Tours & Travel</h3>
+            <div class="phone">(808) 736-4742</div>
+            <p class="disclaimer">
+                Not a timeshare • No fee to attend • No membership obligations<br>
+                Exclusive travel certificate emailed same day
+            </p>
+        </div>
+    </div>
+</body>
+</html>
